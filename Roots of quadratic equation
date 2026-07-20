@@ -1,0 +1,28 @@
+  #include <bits/stdc++.h>
+using namespace std;
+int main() {
+   int a,b,c;
+   float d;
+   float real,imaginary;
+   cout<<"Enter a,b,c values: ";
+   cin>>a>>b>>c;
+   d=b*b-4*a*c;
+   if(d==0)
+   {
+       cout<<"roots are real and equal"<<"\n";
+       cout<<"Roots are:"<<-b/(2*a)<<","<<-b/(2*a);
+   }
+   else if(d<0)
+   {
+       cout<<"roots are imaginary"<<"\n";
+       real=-b/(2*a);
+       imaginary=sqrt(-d);
+       cout<<"root1:"<<real<<"+"<<"i"<<imaginary<<endl;
+       cout<<"root2:"<<real<<"-"<<"i"<<imaginary<<endl;
+   }
+   else{
+       cout<<"Roots are rational and unequal"<<"\n";
+       cout<<"root1:"<<(-b+sqrt(d))/2*a<<"\n"<<"root2:"<<(-b-sqrt(d))/2*a;
+       }
+    return 0;
+}
