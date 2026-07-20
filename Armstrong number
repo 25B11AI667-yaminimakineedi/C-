@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+int main() {
+   int n,a,x,temp;
+   cin>>n;
+   temp=n;
+   a=0;
+   while(n>0){
+   x=n%10;
+   a=a+x*x*x;
+   n=n/10;
+   }
+  if(a==temp)
+  {
+      cout<<"Its an armstrong number";
+  }
+  else{
+      cout<<"Its not an armstong number";
+  }
+ return 0;
+}
