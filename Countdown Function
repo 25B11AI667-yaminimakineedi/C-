@@ -1,19 +1,19 @@
 #include <iostream>
 using namespace std;
-void p(int n)
+void countdown(int n)
 {
     if (n<1)
     {
         return;
     }
      cout<<n<<" ";
-  p(n-1);
+  countdown(n-1);
  
 
 }
 int main() {
     int n;
     cin>>n;
-    p(n);
+    countdown(n);
     return 0;
 }
